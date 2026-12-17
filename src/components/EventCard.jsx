@@ -33,7 +33,20 @@ export default function EventCard({ event, index = 0, onSelectEvent }) {
           <EventIcon iconName={event.iconName} size={23} />
         </div>
         <div className="event-header-text">
-          <span className="event-index-tag">EVENT {event.shortCode}</span>
+          <div className="event-index-row">
+            <span className="event-index-tag">EVENT {event.shortCode}</span>
+            {event.stageType && (
+              <span
+                className={`event-stage-badge ${
+                  event.stageType === 'ON STAGE'
+                    ? 'event-stage-badge--on-stage'
+                    : 'event-stage-badge--off-stage'
+                }`}
+              >
+                {event.stageType}
+              </span>
+            )}
+          </div>
           <h3 className="event-card-title">{event.title}</h3>
         </div>
       </div>

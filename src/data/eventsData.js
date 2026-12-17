@@ -1,3 +1,5 @@
+import rulebookPdf from '../../assets/images/National Mathematiocs Day 26 Rule Book.pdf';
+
 export const COLLEGE_INFO = {
   name: 'DWARAKA DOSS GOVERDHAN DOSS VAISHNAV COLLEGE',
   autonomous: '(Autonomous)',
@@ -34,7 +36,7 @@ export const RULEBOOK_INFO = {
   title: 'Rule Book',
   subtitle: 'Click to view the rulebook',
   buttonLabel: 'VIEW RULE BOOK',
-  pdfUrl: '/assets/rulebook.pdf',
+  pdfUrl: rulebookPdf,
 };
 
 export const EVENT_IDS = {
@@ -157,6 +159,7 @@ export const EVENTS_DATA = [
     apiEventCode: EVENT_API_CODES[EVENT_IDS.PAPER_PRESENTATION],
     title: 'PAPER PRESENTATION',
     shortCode: '01',
+    stageType: 'ON STAGE',
     mathGlyph: '∑',
     formulaTag: 'f(x) = ∑ aₙxⁿ',
     iconName: 'presentation',
@@ -260,6 +263,7 @@ export const EVENTS_DATA = [
     apiEventCode: EVENT_API_CODES[EVENT_IDS.MATH_QUIZ],
     title: 'MATH QUIZ',
     shortCode: '02',
+    stageType: 'ON STAGE',
     mathGlyph: 'π',
     formulaTag: 'e^(iπ) + 1 = 0',
     iconName: 'brain',
@@ -286,6 +290,7 @@ export const EVENTS_DATA = [
     apiEventCode: EVENT_API_CODES[EVENT_IDS.MATH_AUCTION],
     title: 'MATH AUCTION',
     shortCode: '03',
+    stageType: 'OFF STAGE',
     mathGlyph: '∫',
     formulaTag: '∫₀^∞ e^(-x²) dx',
     iconName: 'gavel',
@@ -310,6 +315,7 @@ export const EVENTS_DATA = [
     apiEventCode: EVENT_API_CODES[EVENT_IDS.MATH_ESCAPE_ROOM],
     title: 'MATH ESCAPE ROOM',
     shortCode: '04',
+    stageType: 'OFF STAGE',
     mathGlyph: '∆',
     formulaTag: '∆ = b² − 4ac',
     iconName: 'key',
