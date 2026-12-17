@@ -1,0 +1,219 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-ivory);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+h1, h2, h3, h4, p, ul, ol {
+  margin: 0;
+}
+
+ul, ol {
+  padding: 0;
+  list-style: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+/* App Shell */
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background-color: var(--color-ivory);
+  background-image:
+    radial-gradient(circle at 8% 18%, rgba(240, 232, 248, 0.72) 0%, transparent 40%),
+    radial-gradient(circle at 92% 76%, rgba(240, 232, 248, 0.65) 0%, transparent 42%);
+}
+
+.app-main {
+  flex: 1 0 auto;
+  width: 100%;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* ==========================================================================
+   UNIFIED PILL BUTTON SYSTEM (ROYAL PURPLE & CHAMPAGNE GOLD)
+   ========================================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 46px;
+  height: 46px;
+  padding: 0 24px;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid transparent;
+  font-family: var(--font-sans);
+  font-size: 0.84375rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast),
+    box-shadow var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.btn:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: var(--color-surface);
+  border-color: var(--color-gold);
+  box-shadow: 0 3px 10px rgba(36, 16, 57, 0.16);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--color-primary-hover);
+  border-color: var(--color-gold);
+  box-shadow: 0 5px 14px rgba(53, 20, 91, 0.24);
+  transform: translateY(-1px);
+}
+
+.btn-primary:active:not(:disabled) {
+  background-color: var(--color-primary-deep);
+  transform: translateY(0) scale(0.98);
+}
+
+.btn-gold {
+  background-color: var(--color-gold-btn);
+  color: var(--color-surface);
+  border-color: var(--color-gold);
+  box-shadow: 0 3px 10px rgba(181, 136, 51, 0.2);
+}
+
+.btn-gold:hover:not(:disabled) {
+  background-color: var(--color-gold-btn-hover);
+  border-color: var(--color-gold);
+  box-shadow: 0 5px 14px rgba(158, 116, 38, 0.26);
+  transform: translateY(-1px);
+}
+
+.btn-gold:active:not(:disabled) {
+  background-color: #8A641E;
+  transform: translateY(0) scale(0.98);
+}
+
+.btn-outline {
+  background-color: var(--color-ivory);
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.btn-outline:hover:not(:disabled) {
+  background-color: var(--color-primary-soft);
+  border-color: var(--color-primary);
+  transform: translateY(-1px);
+}
+
+.btn-outline:active:not(:disabled) {
+  background-color: #E3D6F2;
+  transform: translateY(0) scale(0.98);
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.btn-arrow-shift {
+  transition: transform var(--transition-fast);
+}
+
+.btn:hover:not(:disabled) .btn-arrow-shift {
+  transform: translateX(3px);
+}
+
+.spin-icon {
+  animation: spin 0.85s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .btn,
+  .btn-arrow-shift {
+    transition: none;
+  }
+  .spin-icon {
+    animation-duration: 1.8s;
+  }
+}

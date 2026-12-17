@@ -1,0 +1,61 @@
+:root {
+  /* Royal Purple & Champagne Gold Academic Palette */
+  --color-primary: #35145B;
+  --color-primary-deep: #241039;
+  --color-primary-hover: #471C78;
+  --color-primary-active: #241039;
+  --color-primary-soft: #F0E8F8;
+
+  --color-gold: #D5AD58;
+  --color-gold-btn: #B58833;
+  --color-gold-btn-hover: #9E7426;
+  --color-gold-text: #8C6318;
+  --color-gold-soft: #FBF3DF;
+
+  --color-ivory: #FFF9F1;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F7EFFC;
+
+  --color-text: #281B36;
+  --color-text-muted: #58496B;
+  --color-text-subtle: #746488;
+
+  --color-border: #E5D9EE;
+  --color-border-strong: #D2BFE2;
+  --color-border-gold: #DEC07C;
+
+  /* Notice Palette (Warm Champagne Ivory) */
+  --color-notice-bg: #FCF4DF;
+  --color-notice-border: #D5AD58;
+  --color-notice-accent: #35145B;
+  --color-notice-text: #281B36;
+
+  /* Success & Validation States */
+  --color-success: #217A53;
+  --color-success-soft: #ECF7F1;
+  --color-success-border: #B3DEC9;
+
+  --color-error: #B4233C;
+  --color-error-soft: #FDF1F4;
+  --color-error-border: #EBBAC3;
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Cinzel', Georgia, 'Times New Roman', serif;
+  --font-serif-italic: 'Cormorant Garamond', Georgia, serif;
+  --font-mono: 'IBM Plex Mono', Consolas, monospace;
+
+  /* Radii & Shadows */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+  --shadow-card: 0 4px 16px rgba(36, 16, 57, 0.06);
+  --shadow-hover: 0 8px 24px rgba(53, 20, 91, 0.12);
+
+  /* Layout */
+  --container-max: 1240px;
+  --gutter: 16px;
+  --transition-fast: 170ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-med: 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
